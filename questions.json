@@ -1,1 +1,189 @@
-{"date":"2026-12-01","difficulty":8,"questions":[{"answer":"The Godfather","category":"Film","fact":"It won the Academy Award for Best Picture.","group":"Screen & Stage","id":"q1","options":["The Godfather","Scarface","Goodfellas","Casino"],"question":"Which 1972 film stars Marlon Brando as a New York crime boss?","type":"multiple_choice"},{"answer":"Julie Andrews","category":"Film","fact":"It was her first film role, and she won the Academy Award for it.","group":"Screen & Stage","id":"q2","question":"Which actress played Mary Poppins in the 1964 film?","type":"typed"},{"answer":"John Cleese","category":"Television","fact":"Cleese co-wrote the show with Connie Booth.","group":"Screen & Stage","id":"q3","options":["John Cleese","Eric Idle","Michael Palin","Terry Jones"],"question":"Which actor played Basil Fawlty in 'Fawlty Towers'?","type":"multiple_choice"},{"answer":"Queen","category":"Music","fact":"'Bohemian Rhapsody' stayed at number one in the UK for nine weeks.","group":"Music & Pop Culture","id":"q4","options":["Queen","Led Zeppelin","Pink Floyd","The Who"],"question":"Which band had a 1975 hit with 'Bohemian Rhapsody'?","type":"multiple_choice"},{"answer":"Central Perk","category":"Popular Culture","fact":"The café in 'Friends' is run by Gunther.","group":"Music & Pop Culture","id":"q5","question":"What is the name of the café in 'Friends' where the group hangs out?","type":"typed"},{"answer":"Aretha Franklin","category":"Music","fact":"'Respect' (1967) is her signature song.","group":"Music & Pop Culture","id":"q6","question":"Which singer is known as the 'Queen of Soul'?","type":"typed"},{"answer":"Great Victoria Desert","category":"Australia","fact":"It covers about 348,000 square kilometres across Western Australia and South Australia.","group":"Australia & the World","id":"q7","options":["Great Victoria Desert","Simpson Desert","Gibson Desert","Great Sandy Desert"],"question":"Which Australian desert is the largest?","type":"multiple_choice"},{"answer":"Cairo","category":"Geography","fact":"Cairo is the largest city in the Arab world.","group":"Australia & the World","id":"q8","question":"What is the capital city of Egypt?","type":"typed"},{"answer":"King John","category":"History","fact":"The Magna Carta was signed at Runnymede in 1215.","group":"Australia & the World","id":"q9","options":["King John","Henry VIII","Richard I","Edward I"],"question":"Which king signed the Magna Carta in 1215?","type":"multiple_choice"},{"answer":"Johannes Vermeer","category":"Arts & Literature","fact":"He painted 'Girl with a Pearl Earring' around 1665.","group":"Arts, Words & Food","id":"q10","question":"Who painted 'Girl with a Pearl Earring'?","type":"typed"},{"answer":"Stewardesses","category":"Words & Language","fact":"'Stewardesses' uses only letters on the left-hand side of a standard keyboard.","group":"Arts, Words & Food","id":"q11","question":"What is the longest word in the English language that can be typed using only the left hand on a standard keyboard?","type":"typed"},{"answer":"Vanilla","category":"Food & Drink","fact":"Vanilla comes from the seed pods of a tropical orchid.","group":"Arts, Words & Food","id":"q12","options":["Vanilla","Cinnamon","Nutmeg","Cardamom"],"question":"Which spice is made from dried orchid pods?","type":"multiple_choice"},{"answer":"Jupiter","category":"Science & Nature","fact":"Jupiter is more massive than all the other planets combined.","group":"Science & Today","id":"q13","question":"What is the largest planet in our solar system?","type":"typed"},{"answer":"Ostrich","category":"Science & Nature","fact":"Ostriches cannot fly, but they can run at 70 kilometres an hour.","group":"Science & Today","id":"q14","options":["Ostrich","Emu","Cassowary","Albatross"],"question":"Which bird is the largest in the world?","type":"multiple_choice"},{"answer":"4.85%","category":"Current Events","fact":"The Reserve Bank raised the cash rate to 4.85% in early November 2026.","group":"Science & Today","id":"q15","options":["4.35%","4.6%","4.85%","5.1%"],"question":"What is the Reserve Bank's cash rate after its November 2026 rise?","type":"multiple_choice"}]}
+{
+  "date": "2026-12-01",
+  "difficulty": 8,
+  "questions": [
+    {
+      "answer": "Blade Runner",
+      "category": "Film",
+      "fact": "It was directed by Ridley Scott.",
+      "group": "Screen & Stage",
+      "id": "q1",
+      "options": [
+        "Blade Runner",
+        "The Terminator",
+        "RoboCop",
+        "Total Recall"
+      ],
+      "question": "Which 1982 film stars Harrison Ford as a detective hunting rogue androids in a rain-soaked Los Angeles?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "Julie Andrews",
+      "category": "Film",
+      "fact": "It was her first film role, and she won the Academy Award for it.",
+      "group": "Screen & Stage",
+      "id": "q2",
+      "question": "Which actress played Mary Poppins in the 1964 film?",
+      "type": "typed"
+    },
+    {
+      "answer": "John Cleese",
+      "category": "Television",
+      "fact": "Cleese co-wrote the show with Connie Booth.",
+      "group": "Screen & Stage",
+      "id": "q3",
+      "options": [
+        "John Cleese",
+        "Eric Idle",
+        "Michael Palin",
+        "Terry Jones"
+      ],
+      "question": "Which actor played Basil Fawlty in 'Fawlty Towers'?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "Led Zeppelin",
+      "category": "Music",
+      "fact": "It was never released as a single.",
+      "group": "Music & Pop Culture",
+      "id": "q4",
+      "options": [
+        "Led Zeppelin",
+        "Deep Purple",
+        "Black Sabbath",
+        "The Who"
+      ],
+      "question": "Which band had a 1971 hit with 'Stairway to Heaven'?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "Monk's Caf\u00e9",
+      "category": "Popular Culture",
+      "fact": "Its exterior is Tom's Restaurant in New York.",
+      "group": "Music & Pop Culture",
+      "id": "q5",
+      "question": "What is the name of the caf\u00e9 in 'Seinfeld' where Jerry and the gang meet?",
+      "type": "typed"
+    },
+    {
+      "answer": "Aretha Franklin",
+      "category": "Music",
+      "fact": "'Respect' (1967) is her signature song.",
+      "group": "Music & Pop Culture",
+      "id": "q6",
+      "question": "Which singer is known as the 'Queen of Soul'?",
+      "type": "typed"
+    },
+    {
+      "answer": "Great Victoria Desert",
+      "category": "Australia",
+      "fact": "It covers about 348,000 square kilometres across Western Australia and South Australia.",
+      "group": "Australia & the World",
+      "id": "q7",
+      "options": [
+        "Great Victoria Desert",
+        "Simpson Desert",
+        "Gibson Desert",
+        "Great Sandy Desert"
+      ],
+      "question": "Which Australian desert is the largest?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "Cairo",
+      "category": "Geography",
+      "fact": "Cairo is the largest city in the Arab world.",
+      "group": "Australia & the World",
+      "id": "q8",
+      "question": "What is the capital city of Egypt?",
+      "type": "typed"
+    },
+    {
+      "answer": "King John",
+      "category": "History",
+      "fact": "The Magna Carta was signed at Runnymede in 1215.",
+      "group": "Australia & the World",
+      "id": "q9",
+      "options": [
+        "King John",
+        "Henry VIII",
+        "Richard I",
+        "Edward I"
+      ],
+      "question": "Which king signed the Magna Carta in 1215?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "Johannes Vermeer",
+      "category": "Arts & Literature",
+      "fact": "He painted 'Girl with a Pearl Earring' around 1665.",
+      "group": "Arts, Words & Food",
+      "id": "q10",
+      "question": "Who painted 'Girl with a Pearl Earring'?",
+      "type": "typed"
+    },
+    {
+      "answer": "Stewardesses",
+      "category": "Words & Language",
+      "fact": "'Stewardesses' uses only letters on the left-hand side of a standard keyboard.",
+      "group": "Arts, Words & Food",
+      "id": "q11",
+      "question": "What is the longest word in the English language that can be typed using only the left hand on a standard keyboard?",
+      "type": "typed"
+    },
+    {
+      "answer": "Paprika",
+      "category": "Food & Drink",
+      "fact": "Hungary grows two main types, sweet and hot.",
+      "group": "Arts, Words & Food",
+      "id": "q12",
+      "options": [
+        "Paprika",
+        "Turmeric",
+        "Saffron",
+        "Cumin"
+      ],
+      "question": "Which spice is made from dried red peppers and is the national spice of Hungary?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "Jupiter",
+      "category": "Science & Nature",
+      "fact": "Jupiter is more massive than all the other planets combined.",
+      "group": "Science & Today",
+      "id": "q13",
+      "question": "What is the largest planet in our solar system?",
+      "type": "typed"
+    },
+    {
+      "answer": "Ostrich",
+      "category": "Science & Nature",
+      "fact": "Ostriches cannot fly, but they can run at 70 kilometres an hour.",
+      "group": "Science & Today",
+      "id": "q14",
+      "options": [
+        "Ostrich",
+        "Emu",
+        "Cassowary",
+        "Albatross"
+      ],
+      "question": "Which bird is the largest in the world?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "4.85%",
+      "category": "Current Events",
+      "fact": "The Reserve Bank raised the cash rate to 4.85% in early November 2026.",
+      "group": "Science & Today",
+      "id": "q15",
+      "options": [
+        "4.35%",
+        "4.6%",
+        "4.85%",
+        "5.1%"
+      ],
+      "question": "What is the Reserve Bank's cash rate after its November 2026 rise?",
+      "type": "multiple_choice"
+    }
+  ]
+}
