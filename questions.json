@@ -1,1 +1,189 @@
-{"date":"2026-12-02","difficulty":8,"questions":[{"answer":"Star Wars","category":"Film","fact":"It was released on 25 May 1977.","group":"Screen & Stage","id":"q1","options":["Star Wars","Close Encounters of the Third Kind","Superman","Alien"],"question":"Which 1977 film launched the Star Wars saga?","type":"multiple_choice"},{"answer":"Sean Connery","category":"Film","fact":"Connery played James Bond in seven films.","group":"Screen & Stage","id":"q2","question":"Which actor played James Bond in 'Goldfinger' (1964)?","type":"typed"},{"answer":"USS Enterprise","category":"Television","fact":"The original series' ship was NCC-1701.","group":"Screen & Stage","id":"q3","options":["USS Enterprise","USS Voyager","USS Discovery","USS Defiant"],"question":"What is the name of the ship in 'Star Trek'?","type":"multiple_choice"},{"answer":"Beethoven","category":"Music","fact":"The 'Moonlight Sonata' was written in 1801.","group":"Music & Pop Culture","id":"q4","options":["Beethoven","Mozart","Bach","Chopin"],"question":"Which composer wrote the 'Moonlight Sonata'?","type":"multiple_choice"},{"answer":"Ron Weasley","category":"Popular Culture","fact":"Ron is one of the trio with Harry and Hermione.","group":"Music & Pop Culture","id":"q5","question":"What is the name of Harry Potter's best friend with red hair?","type":"typed"},{"answer":"Whitney Houston","category":"Music","fact":"The song is from the film 'The Bodyguard'.","group":"Music & Pop Culture","id":"q6","question":"Which singer released 'I Will Always Love You' in 1992?","type":"typed"},{"answer":"Adelaide","category":"Australia","fact":"Adelaide was founded in 1836.","group":"Australia & the World","id":"q7","options":["Adelaide","Hobart","Darwin","Perth"],"question":"Which Australian city is the capital of South Australia?","type":"multiple_choice"},{"answer":"Bangkok","category":"Geography","fact":"Bangkok is the capital and largest city of Thailand.","group":"Australia & the World","id":"q8","question":"What is the capital city of Thailand?","type":"typed"},{"answer":"New Zealand","category":"History","fact":"New Zealand gave women the vote in 1893; Australia followed federally in 1902.","group":"Australia & the World","id":"q9","options":["New Zealand","Australia","United Kingdom","United States"],"question":"Which country was the first to give women the vote?","type":"multiple_choice"},{"answer":"Leonardo da Vinci","category":"Arts & Literature","fact":"The 'Mona Lisa' was painted in the early 1500s and now hangs in the Louvre.","group":"Arts, Words & Food","id":"q10","question":"Who painted the 'Mona Lisa'?","type":"typed"},{"answer":"Idiom","category":"Words & Language","fact":"An idiom cannot be understood from its individual words, like 'it's raining cats and dogs'.","group":"Arts, Words & Food","id":"q11","question":"What is the term for a phrase that means something different from its literal words, like 'it's raining cats and dogs'?","type":"typed"},{"answer":"China","category":"Food & Drink","fact":"China grows more tea than any other country.","group":"Arts, Words & Food","id":"q12","options":["China","India","Sri Lanka","Kenya"],"question":"Which country is the largest producer of tea?","type":"multiple_choice"},{"answer":"Sodium chloride","category":"Science & Nature","fact":"Its chemical formula is NaCl.","group":"Science & Today","id":"q13","question":"What is the chemical formula for table salt?","type":"typed"},{"answer":"Polar bear","category":"Science & Nature","fact":"Male polar bears can weigh up to 700 kilograms.","group":"Science & Today","id":"q14","options":["Polar bear","Grizzly bear","Lion","Tiger"],"question":"Which animal is known as the largest land predator?","type":"multiple_choice"},{"answer":"4.9%","category":"Current Events","fact":"The ABS released the figures in November 2026.","group":"Science & Today","id":"q15","options":["4.1%","4.5%","4.9%","5.3%"],"question":"Australia's unemployment rate rose to what level in November 2026, its highest since 2021?","type":"multiple_choice"}]}
+{
+  "date": "2026-12-03",
+  "difficulty": 8,
+  "questions": [
+    {
+      "answer": "Die Hard",
+      "category": "Film",
+      "fact": "It stars Bruce Willis as John McClane.",
+      "group": "Screen & Stage",
+      "id": "q1",
+      "options": [
+        "Die Hard",
+        "Lethal Weapon",
+        "The Terminator",
+        "Rambo"
+      ],
+      "question": "Which 1988 film features a man trapped in a skyscraper on Christmas Eve?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "Harrison Ford",
+      "category": "Film",
+      "fact": "He first played the role in 'Raiders of the Lost Ark' (1981).",
+      "group": "Screen & Stage",
+      "id": "q2",
+      "question": "Which actor played Indiana Jones?",
+      "type": "typed"
+    },
+    {
+      "answer": "George Cole",
+      "category": "Television",
+      "fact": "Minder ran from 1979 to 1994.",
+      "group": "Screen & Stage",
+      "id": "q3",
+      "options": [
+        "George Cole",
+        "Dennis Waterman",
+        "John Thaw",
+        "David Jason"
+      ],
+      "question": "Who played Arthur Daley in 'Minder'?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "Pink Floyd",
+      "category": "Music",
+      "fact": "'The Dark Side of the Moon' is one of the best-selling albums of all time.",
+      "group": "Music & Pop Culture",
+      "id": "q4",
+      "options": [
+        "Pink Floyd",
+        "Led Zeppelin",
+        "Yes",
+        "Genesis"
+      ],
+      "question": "Which band released 'The Dark Side of the Moon' in 1973?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "Santa's Little Helper",
+      "category": "Popular Culture",
+      "fact": "The Simpsons adopt him in the first episode of the series.",
+      "group": "Music & Pop Culture",
+      "id": "q5",
+      "question": "In 'The Simpsons', what is the name of the family's dog?",
+      "type": "typed"
+    },
+    {
+      "answer": "Paul Simon",
+      "category": "Music",
+      "fact": "'The Sound of Silence' was released in 1964 and became a hit in 1965.",
+      "group": "Music & Pop Culture",
+      "id": "q6",
+      "question": "Which singer-songwriter wrote 'The Sound of Silence'?",
+      "type": "typed"
+    },
+    {
+      "answer": "Sydney",
+      "category": "Australia",
+      "fact": "Sydney has about 5.5 million people.",
+      "group": "Australia & the World",
+      "id": "q7",
+      "options": [
+        "Sydney",
+        "Melbourne",
+        "Brisbane",
+        "Perth"
+      ],
+      "question": "Which Australian city is the largest?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "Athens",
+      "category": "Geography",
+      "fact": "Athens is one of the oldest cities in the world.",
+      "group": "Australia & the World",
+      "id": "q8",
+      "question": "What is the capital city of Greece?",
+      "type": "typed"
+    },
+    {
+      "answer": "Russia",
+      "category": "History",
+      "fact": "The United States paid $7.2 million for Alaska in 1867.",
+      "group": "Australia & the World",
+      "id": "q9",
+      "options": [
+        "Russia",
+        "Canada",
+        "Spain",
+        "France"
+      ],
+      "question": "Which country did the United States buy Alaska from in 1867?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "J.K. Rowling",
+      "category": "Arts & Literature",
+      "fact": "The first 'Harry Potter' book was published in 1997.",
+      "group": "Arts, Words & Food",
+      "id": "q10",
+      "question": "Who wrote the 'Harry Potter' books?",
+      "type": "typed"
+    },
+    {
+      "answer": "E",
+      "category": "Words & Language",
+      "fact": "The letter E appears in about 11% of English text.",
+      "group": "Arts, Words & Food",
+      "id": "q11",
+      "question": "Which letter is the most common in the English language?",
+      "type": "typed"
+    },
+    {
+      "answer": "Kombucha",
+      "category": "Food & Drink",
+      "fact": "Kombucha is tea fermented with a SCOBY culture.",
+      "group": "Arts, Words & Food",
+      "id": "q12",
+      "options": [
+        "Kombucha",
+        "Kefir",
+        "Kvass",
+        "Mead"
+      ],
+      "question": "Which drink is made from fermented tea?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "Mitochondria",
+      "category": "Science & Nature",
+      "fact": "They produce most of the cell's energy.",
+      "group": "Science & Today",
+      "id": "q13",
+      "question": "What is known as the powerhouse of the cell?",
+      "type": "typed"
+    },
+    {
+      "answer": "The Sun",
+      "category": "Science & Nature",
+      "fact": "The Sun is about 150 million kilometres from Earth.",
+      "group": "Science & Today",
+      "id": "q14",
+      "options": [
+        "The Sun",
+        "Proxima Centauri",
+        "Alpha Centauri",
+        "Sirius"
+      ],
+      "question": "What is the closest star to Earth?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "2030",
+      "category": "Current Events",
+      "fact": "The freeze keeps the maximum Australians pay for a subsidised prescription at $25.",
+      "group": "Science & Today",
+      "id": "q15",
+      "options": [
+        "2027",
+        "2028",
+        "2030",
+        "2035"
+      ],
+      "question": "Australia's $25 PBS medicine price freeze has been extended until which year?",
+      "type": "multiple_choice"
+    }
+  ]
+}
