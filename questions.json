@@ -1,1 +1,219 @@
-ewogICJkYXRlIjogIjIwMjYtMTItMTIiLAogICJkaWZmaWN1bHR5IjogOCwKICAicXVlc3Rpb25zIjogWwogICAgewogICAgICAiYW5zd2VyIjogIkNhc2FibGFuY2EiLAogICAgICAiY2F0ZWdvcnkiOiAiRmlsbSIsCiAgICAgICJmYWN0IjogIkh1bXBocmV5IEJvZ2FydCBhbmQgSW5ncmlkIEJlcmdtYW4gc3RhcnJlZCBpbiB0aGUgZmlsbS4iLAogICAgICAiZ3JvdXAiOiAiU2NyZWVuICYgU3RhZ2UiLAogICAgICAiaWQiOiAicTEiLAogICAgICAib3B0aW9ucyI6IFsKICAgICAgICAiQ2FzYWJsYW5jYSIsCiAgICAgICAgIkdvbmUgd2l0aCB0aGUgV2luZCIsCiAgICAgICAgIkNpdGl6ZW4gS2FuZSIsCiAgICAgICAgIlRoZSBNYWx0ZXNlIEZhbGNvbiIKICAgICAgXSwKICAgICAgInF1ZXN0aW9uIjogIldoaWNoIDE5NDIgZmlsbSBmZWF0dXJlcyB0aGUgbGluZSAnSGVyZSdzIGxvb2tpbmcgYXQgeW91LCBraWQnPyIsCiAgICAgICJ0eXBlIjogIm11bHRpcGxlX2Nob2ljZSIKICAgIH0sCiAgICB7CiAgICAgICJhbnN3ZXIiOiAiU3lsdmVzdGVyIFN0YWxsb25lIiwKICAgICAgImNhdGVnb3J5IjogIkZpbG0iLAogICAgICAiZmFjdCI6ICJTdGFsbG9uZSBhbHNvIHdyb3RlIHRoZSBzY3JlZW5wbGF5LiIsCiAgICAgICJncm91cCI6ICJTY3JlZW4gJiBTdGFnZSIsCiAgICAgICJpZCI6ICJxMiIsCiAgICAgICJxdWVzdGlvbiI6ICJXaGljaCBhY3RvciBwbGF5ZWQgUm9ja3kgQmFsYm9hIGluIHRoZSAxOTc2IGZpbG0gJ1JvY2t5Jz8iLAogICAgICAidHlwZSI6ICJ0eXBlZCIKICAgIH0sCiAgICB7CiAgICAgICJhbnN3ZXIiOiAiVGhlIFZpY2FyIG9mIERpYmxleSIsCiAgICAgICJjYXRlZ29yeSI6ICJUZWxldmlzaW9uIiwKICAgICAgImZhY3QiOiAiRGF3biBGcmVuY2ggcGxheWVkIHRoZSB2aWNhciwgR2VyYWxkaW5lIEdyYW5nZXIuIiwKICAgICAgImdyb3VwIjogIlNjcmVlbiAmIFN0YWdlIiwKICAgICAgImlkIjogInEzIiwKICAgICAgIm9wdGlvbnMiOiBbCiAgICAgICAgIlRoZSBWaWNhciBvZiBEaWJsZXkiLAogICAgICAgICJUaGUgR29vZCBMaWZlIiwKICAgICAgICAiS2VlcGluZyBVcCBBcHBlYXJhbmNlcyIsCiAgICAgICAgIkxhc3Qgb2YgdGhlIFN1bW1lciBXaW5lIgogICAgICBdLAogICAgICAicXVlc3Rpb24iOiAiV2hpY2ggQkJDIHNpdGNvbSBmZWF0dXJlcyBhIHZpY2FyIHBsYXllZCBieSBEYXduIEZyZW5jaD8iLAogICAgICAidHlwZSI6ICJtdWx0aXBsZV9jaG9pY2UiCiAgICB9LAogICAgewogICAgICAiYW5zd2VyIjogIk1pZG5pZ2h0IE9pbCIsCiAgICAgICJjYXRlZ29yeSI6ICJNdXNpYyIsCiAgICAgICJmYWN0IjogIlRoZSBzb25nIHdhcyBhIHByb3Rlc3QgYWJvdXQgZ2l2aW5nIEFib3JpZ2luYWwgbGFuZCBiYWNrIHRvIGl0cyBvd25lcnMuIiwKICAgICAgImdyb3VwIjogIk11c2ljICYgUG9wIEN1bHR1cmUiLAogICAgICAiaWQiOiAicTQiLAogICAgICAib3B0aW9ucyI6IFsKICAgICAgICAiTWlkbmlnaHQgT2lsIiwKICAgICAgICAiSU5YUyIsCiAgICAgICAgIkNyb3dkZWQgSG91c2UiLAogICAgICAgICJDb2xkIENoaXNlbCIKICAgICAgXSwKICAgICAgInF1ZXN0aW9uIjogIldoaWNoIGJhbmQgcmVsZWFzZWQgdGhlIDE5ODcgaGl0ICdCZWRzIEFyZSBCdXJuaW5nJz8iLAogICAgICAidHlwZSI6ICJtdWx0aXBsZV9jaG9pY2UiCiAgICB9LAogICAgewogICAgICAiYW5zd2VyIjogIkpvaG4gRmFybmhhbSIsCiAgICAgICJjYXRlZ29yeSI6ICJNdXNpYyIsCiAgICAgICJmYWN0IjogIlRoZSBzb25nIGNhbWUgZnJvbSBGYXJuaGFtJ3MgYWxidW0gJ1doaXNwZXJpbmcgSmFjaycuIiwKICAgICAgImdyb3VwIjogIk11c2ljICYgUG9wIEN1bHR1cmUiLAogICAgICAiaWQiOiAicTUiLAogICAgICAicXVlc3Rpb24iOiAiV2hpY2ggQXVzdHJhbGlhbiBzaW5nZXIgcmVsZWFzZWQgdGhlIDE5ODYgaGl0ICdZb3UncmUgdGhlIFZvaWNlJz8iLAogICAgICAidHlwZSI6ICJ0eXBlZCIKICAgIH0sCiAgICB7CiAgICAgICJhbnN3ZXIiOiAiVGhlIEVtcGlyZSBTdHJpa2VzIEJhY2siLAogICAgICAiY2F0ZWdvcnkiOiAiUG9wdWxhciBDdWx0dXJlIiwKICAgICAgImZhY3QiOiAiVGhlIGxpbmUgaXMgc3Bva2VuIGJ5IERhcnRoIFZhZGVyIHRvIEx1a2UgU2t5d2Fsa2VyLiIsCiAgICAgICJncm91cCI6ICJNdXNpYyAmIFBvcCBDdWx0dXJlIiwKICAgICAgImlkIjogInE2IiwKICAgICAgIm9wdGlvbnMiOiBbCiAgICAgICAgIlJldHVybiBvZiB0aGUgSmVkaSIsCiAgICAgICAgIkEgTmV3IEhvcGUiLAogICAgICAgICJUaGUgRW1waXJlIFN0cmlrZXMgQmFjayIsCiAgICAgICAgIlRoZSBQaGFudG9tIE1lbmFjZSIKICAgICAgXSwKICAgICAgInF1ZXN0aW9uIjogIldoaWNoIDE5ODAgZmlsbSBmZWF0dXJlcyB0aGUgbGluZSAnSSBhbSB5b3VyIGZhdGhlcic/IiwKICAgICAgInR5cGUiOiAibXVsdGlwbGVfY2hvaWNlIgogICAgfSwKICAgIHsKICAgICAgImFuc3dlciI6ICJCcmlzYmFuZSBSaXZlciIsCiAgICAgICJjYXRlZ29yeSI6ICJBdXN0cmFsaWEiLAogICAgICAiZmFjdCI6ICJUaGUgQnJpc2JhbmUgUml2ZXIgZmxvd3MgaW50byBNb3JldG9uIEJheS4iLAogICAgICAiZ3JvdXAiOiAiQXVzdHJhbGlhICYgdGhlIFdvcmxkIiwKICAgICAgImlkIjogInE3IiwKICAgICAgIm9wdGlvbnMiOiBbCiAgICAgICAgIlN3YW4gUml2ZXIiLAogICAgICAgICJZYXJyYSBSaXZlciIsCiAgICAgICAgIkJyaXNiYW5lIFJpdmVyIiwKICAgICAgICAiTXVycmF5IFJpdmVyIgogICAgICBdLAogICAgICAicXVlc3Rpb24iOiAiV2hpY2ggcml2ZXIgZmxvd3MgdGhyb3VnaCBCcmlzYmFuZT8iLAogICAgICAidHlwZSI6ICJtdWx0aXBsZV9jaG9pY2UiCiAgICB9LAogICAgewogICAgICAiYW5zd2VyIjogIkJlcmxpbiIsCiAgICAgICJjYXRlZ29yeSI6ICJHZW9ncmFwaHkiLAogICAgICAiZmFjdCI6ICJCZXJsaW4gYmVjYW1lIHRoZSBjYXBpdGFsIG9mIGEgcmV1bmlmaWVkIEdlcm1hbnkgaW4gMTk5MC4iLAogICAgICAiZ3JvdXAiOiAiQXVzdHJhbGlhICYgdGhlIFdvcmxkIiwKICAgICAgImlkIjogInE4IiwKICAgICAgIm9wdGlvbnMiOiBbCiAgICAgICAgIk11bmljaCIsCiAgICAgICAgIkhhbWJ1cmciLAogICAgICAgICJCZXJsaW4iLAogICAgICAgICJGcmFua2Z1cnQiCiAgICAgIF0sCiAgICAgICJxdWVzdGlvbiI6ICJXaGF0IGlzIHRoZSBjYXBpdGFsIGNpdHkgb2YgR2VybWFueT8iLAogICAgICAidHlwZSI6ICJtdWx0aXBsZV9jaG9pY2UiCiAgICB9LAogICAgewogICAgICAiYW5zd2VyIjogIkhhZHJpYW4ncyBXYWxsIiwKICAgICAgImNhdGVnb3J5IjogIkhpc3RvcnkiLAogICAgICAiZmFjdCI6ICJUaGUgd2FsbCB3YXMgYnVpbHQgZnJvbSBBRCAxMjIgb24gdGhlIG9yZGVycyBvZiBFbXBlcm9yIEhhZHJpYW4uIiwKICAgICAgImdyb3VwIjogIkF1c3RyYWxpYSAmIHRoZSBXb3JsZCIsCiAgICAgICJpZCI6ICJxOSIsCiAgICAgICJvcHRpb25zIjogWwogICAgICAgICJIYWRyaWFuJ3MgV2FsbCIsCiAgICAgICAgIkFudG9uaW5lIFdhbGwiLAogICAgICAgICJPZmZhJ3MgRHlrZSIsCiAgICAgICAgIlRoZSBHcmVhdCBXYWxsIG9mIENoaW5hIgogICAgICBdLAogICAgICAicXVlc3Rpb24iOiAiV2hpY2ggUm9tYW4gd2FsbCBtYXJrZWQgdGhlIG5vcnRoZXJuIGZyb250aWVyIG9mIFJvbWFuIEJyaXRhaW4/IiwKICAgICAgInR5cGUiOiAibXVsdGlwbGVfY2hvaWNlIgogICAgfSwKICAgIHsKICAgICAgImFuc3dlciI6ICJDLlMuIExld2lzIiwKICAgICAgImNhdGVnb3J5IjogIkFydHMgJiBMaXRlcmF0dXJlIiwKICAgICAgImZhY3QiOiAiVGhlIGJvb2sgd2FzIGZpcnN0IHB1Ymxpc2hlZCBpbiAxOTUwLiIsCiAgICAgICJncm91cCI6ICJBcnRzLCBXb3JkcyAmIEZvb2QiLAogICAgICAiaWQiOiAicTEwIiwKICAgICAgIm9wdGlvbnMiOiBbCiAgICAgICAgIkouUi5SLiBUb2xraWVuIiwKICAgICAgICAiUm9hbGQgRGFobCIsCiAgICAgICAgIkMuUy4gTGV3aXMiLAogICAgICAgICJFbmlkIEJseXRvbiIKICAgICAgXSwKICAgICAgInF1ZXN0aW9uIjogIldobyB3cm90ZSAnVGhlIExpb24sIHRoZSBXaXRjaCBhbmQgdGhlIFdhcmRyb2JlJz8iLAogICAgICAidHlwZSI6ICJtdWx0aXBsZV9jaG9pY2UiCiAgICB9LAogICAgewogICAgICAiYW5zd2VyIjogIjI2IiwKICAgICAgImNhdGVnb3J5IjogIldvcmRzICYgTGFuZ3VhZ2UiLAogICAgICAiZmFjdCI6ICJUaGUgRW5nbGlzaCBhbHBoYWJldCBoYXMgNSB2b3dlbHMgYW5kIDIxIGNvbnNvbmFudHMuIiwKICAgICAgImdyb3VwIjogIkFydHMsIFdvcmRzICYgRm9vZCIsCiAgICAgICJpZCI6ICJxMTEiLAogICAgICAib3B0aW9ucyI6IFsKICAgICAgICAiMjQiLAogICAgICAgICIyNSIsCiAgICAgICAgIjI2IiwKICAgICAgICAiMjciCiAgICAgIF0sCiAgICAgICJxdWVzdGlvbiI6ICJIb3cgbWFueSBsZXR0ZXJzIGFyZSBpbiB0aGUgRW5nbGlzaCBhbHBoYWJldD8iLAogICAgICAidHlwZSI6ICJtdWx0aXBsZV9jaG9pY2UiCiAgICB9LAogICAgewogICAgICAiYW5zd2VyIjogIk1pc28gcGFzdGUiLAogICAgICAiY2F0ZWdvcnkiOiAiRm9vZCAmIERyaW5rIiwKICAgICAgImZhY3QiOiAiTWlzbyBpcyBhIHBhc3RlIG1hZGUgZnJvbSBmZXJtZW50ZWQgc295YmVhbnMuIiwKICAgICAgImdyb3VwIjogIkFydHMsIFdvcmRzICYgRm9vZCIsCiAgICAgICJpZCI6ICJxMTIiLAogICAgICAib3B0aW9ucyI6IFsKICAgICAgICAiTWlzbyBwYXN0ZSIsCiAgICAgICAgIlNveSBzYXVjZSIsCiAgICAgICAgIlJpY2UgdmluZWdhciIsCiAgICAgICAgIlNlYXdlZWQiCiAgICAgIF0sCiAgICAgICJxdWVzdGlvbiI6ICJXaGF0IGlzIHRoZSBtYWluIGluZ3JlZGllbnQgaW4gdGhlIEphcGFuZXNlIGRpc2ggbWlzbyBzb3VwPyIsCiAgICAgICJ0eXBlIjogIm11bHRpcGxlX2Nob2ljZSIKICAgIH0sCiAgICB7CiAgICAgICJhbnN3ZXIiOiAiUGhvdG9zeW50aGVzaXMiLAogICAgICAiY2F0ZWdvcnkiOiAiU2NpZW5jZSAmIE5hdHVyZSIsCiAgICAgICJmYWN0IjogIlBob3Rvc3ludGhlc2lzIHVzZXMgc3VubGlnaHQsIHdhdGVyIGFuZCBjYXJib24gZGlveGlkZSB0byBtYWtlIGZvb2QgYW5kIG94eWdlbi4iLAogICAgICAiZ3JvdXAiOiAiU2NpZW5jZSAmIFRvZGF5IiwKICAgICAgImlkIjogInExMyIsCiAgICAgICJvcHRpb25zIjogWwogICAgICAgICJSZXNwaXJhdGlvbiIsCiAgICAgICAgIkZlcm1lbnRhdGlvbiIsCiAgICAgICAgIlBob3Rvc3ludGhlc2lzIiwKICAgICAgICAiVHJhbnNwaXJhdGlvbiIKICAgICAgXSwKICAgICAgInF1ZXN0aW9uIjogIldoYXQgaXMgdGhlIG5hbWUgb2YgdGhlIHByb2Nlc3MgYnkgd2hpY2ggcGxhbnRzIG1ha2UgZm9vZCB1c2luZyBzdW5saWdodD8iLAogICAgICAidHlwZSI6ICJtdWx0aXBsZV9jaG9pY2UiCiAgICB9LAogICAgewogICAgICAiYW5zd2VyIjogIk1pdGNoZWxsIFN0YXJjIiwKICAgICAgImNhdGVnb3J5IjogIlNwb3J0IiwKICAgICAgImZhY3QiOiAiU3RhcmMgdG9vayA3IGZvciA1OCBpbiBFbmdsYW5kJ3MgZmlyc3QgaW5uaW5ncywgYSBjYXJlZXIgYmVzdC4iLAogICAgICAiZ3JvdXAiOiAiU2NpZW5jZSAmIFRvZGF5IiwKICAgICAgImlkIjogInExNCIsCiAgICAgICJvcHRpb25zIjogWwogICAgICAgICJNaXRjaGVsbCBTdGFyYyIsCiAgICAgICAgIlRyYXZpcyBIZWFkIiwKICAgICAgICAiQmVuIFN0b2tlcyIsCiAgICAgICAgIlBhdCBDdW1taW5zIgogICAgICBdLAogICAgICAicXVlc3Rpb24iOiAiV2hvIHdhcyBuYW1lZCBwbGF5ZXIgb2YgdGhlIG1hdGNoIGluIHRoZSBmaXJzdCBBc2hlcyBUZXN0IGluIFBlcnRoIGFmdGVyIHRha2luZyB0ZW4gd2lja2V0cz8iLAogICAgICAidHlwZSI6ICJtdWx0aXBsZV9jaG9pY2UiCiAgICB9LAogICAgewogICAgICAiYW5zd2VyIjogIlRoZSBHYWJiYSIsCiAgICAgICJjYXRlZ29yeSI6ICJDdXJyZW50IEV2ZW50cyIsCiAgICAgICJmYWN0IjogIlRoZSBHYWJiYSBpcyBpbiBCcmlzYmFuZTsgdGhlIGZpcnN0IFRlc3Qgd2FzIHBsYXllZCBhdCBPcHR1cyBTdGFkaXVtIGluIFBlcnRoLiIsCiAgICAgICJncm91cCI6ICJTY2llbmNlICYgVG9kYXkiLAogICAgICAiaWQiOiAicTE1IiwKICAgICAgIm9wdGlvbnMiOiBbCiAgICAgICAgIlRoZSBHYWJiYSIsCiAgICAgICAgIlRoZSBNQ0ciLAogICAgICAgICJUaGUgU0NHIiwKICAgICAgICAiT3B0dXMgU3RhZGl1bSIKICAgICAgXSwKICAgICAgInF1ZXN0aW9uIjogIlRoZSBzZWNvbmQgQXNoZXMgVGVzdCwgd2hpY2ggYmVnYW4gb24gNCBEZWNlbWJlciwgaXMgYmVpbmcgcGxheWVkIGF0IHdoaWNoIGdyb3VuZD8iLAogICAgICAidHlwZSI6ICJtdWx0aXBsZV9jaG9pY2UiCiAgICB9CiAgXQp9Cg==
+{
+  "date": "2026-12-19",
+  "difficulty": 8,
+  "questions": [
+    {
+      "answer": "The Great Escape",
+      "category": "Film",
+      "fact": "The jump was performed by stuntman Bud Ekins.",
+      "group": "Screen & Stage",
+      "id": "q1",
+      "options": [
+        "Bullitt",
+        "The Magnificent Seven",
+        "The Great Escape",
+        "Papillon"
+      ],
+      "question": "Which 1963 film features Steve McQueen in a famous motorcycle jump?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "Kirk Douglas",
+      "category": "Film",
+      "fact": "Douglas also produced the film.",
+      "group": "Screen & Stage",
+      "id": "q2",
+      "question": "Which actor played the title role in 'Spartacus' (1960)?",
+      "type": "typed"
+    },
+    {
+      "answer": "Neighbours",
+      "category": "Television",
+      "fact": "Neighbours first aired in 1985.",
+      "group": "Screen & Stage",
+      "id": "q3",
+      "options": [
+        "A Country Practice",
+        "The Sullivans",
+        "Home and Away",
+        "Neighbours"
+      ],
+      "question": "Which Australian soap opera is set in Ramsay Street?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "Dire Straits",
+      "category": "Music",
+      "fact": "'Money for Nothing' was the album's biggest single.",
+      "group": "Music & Pop Culture",
+      "id": "q4",
+      "options": [
+        "The Police",
+        "Dire Straits",
+        "Fleetwood Mac",
+        "Genesis"
+      ],
+      "question": "Which band released the 1985 album 'Brothers in Arms'?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "Dolly Parton",
+      "category": "Music",
+      "fact": "Parton wrote the song about a bank teller who flirted with her husband.",
+      "group": "Music & Pop Culture",
+      "id": "q5",
+      "question": "Which singer released the hit 'Jolene' in 1973?",
+      "type": "typed"
+    },
+    {
+      "answer": "Winnie-the-Pooh",
+      "category": "Popular Culture",
+      "fact": "Pooh was named after a real bear at London Zoo.",
+      "group": "Music & Pop Culture",
+      "id": "q6",
+      "options": [
+        "Paddington Bear",
+        "The Gruffalo",
+        "Winnie-the-Pooh",
+        "Peter Rabbit"
+      ],
+      "question": "Which bear, created by A.A. Milne, is very fond of honey?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "Northern Territory",
+      "category": "Australia",
+      "fact": "Uluru is in Uluru-Kata Tjuta National Park.",
+      "group": "Australia & the World",
+      "id": "q7",
+      "options": [
+        "Northern Territory",
+        "Queensland",
+        "South Australia",
+        "Western Australia"
+      ],
+      "question": "In which Australian state or territory is Uluru located?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "Ankara",
+      "category": "Geography",
+      "fact": "Istanbul is Turkey's largest city, but Ankara is the capital.",
+      "group": "Australia & the World",
+      "id": "q8",
+      "options": [
+        "Antalya",
+        "Istanbul",
+        "Ankara",
+        "Izmir"
+      ],
+      "question": "What is the capital city of Turkey?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "Winston Churchill",
+      "category": "History",
+      "fact": "Churchill was prime minister from 1940 to 1945.",
+      "group": "Australia & the World",
+      "id": "q9",
+      "options": [
+        "Anthony Eden",
+        "Winston Churchill",
+        "Neville Chamberlain",
+        "Clement Attlee"
+      ],
+      "question": "Who was the British prime minister for most of the Second World War?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "Kenneth Grahame",
+      "category": "Arts & Literature",
+      "fact": "The book was first published in 1908.",
+      "group": "Arts, Words & Food",
+      "id": "q10",
+      "options": [
+        "Kenneth Grahame",
+        "A.A. Milne",
+        "Enid Blyton",
+        "Beatrix Potter"
+      ],
+      "question": "Who wrote 'The Wind in the Willows'?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "5",
+      "category": "Words & Language",
+      "fact": "The vowels are A, E, I, O and U.",
+      "group": "Arts, Words & Food",
+      "id": "q11",
+      "options": [
+        "4",
+        "5",
+        "7",
+        "6"
+      ],
+      "question": "How many vowels are there in the English alphabet?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "Rice",
+      "category": "Food & Drink",
+      "fact": "Sake is made by fermenting rice.",
+      "group": "Arts, Words & Food",
+      "id": "q12",
+      "options": [
+        "Corn",
+        "Wheat",
+        "Barley",
+        "Rice"
+      ],
+      "question": "Which grain is used to make the Japanese drink sake?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "Oak",
+      "category": "Science & Nature",
+      "fact": "A single oak can produce thousands of acorns in a good year.",
+      "group": "Science & Today",
+      "id": "q13",
+      "options": [
+        "Elm",
+        "Birch",
+        "Maple",
+        "Oak"
+      ],
+      "question": "Acorns are the nuts of which tree, whose wood is prized for barrels and furniture?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "Ganymede",
+      "category": "Science & Nature",
+      "fact": "Ganymede orbits Jupiter and is larger than the planet Mercury.",
+      "group": "Science & Today",
+      "id": "q14",
+      "options": [
+        "Ganymede",
+        "Callisto",
+        "Titan",
+        "Earth's Moon"
+      ],
+      "question": "Which is the largest moon in our solar system?",
+      "type": "multiple_choice"
+    },
+    {
+      "answer": "24.8%",
+      "category": "Current Events",
+      "fact": "More than 26,000 electric cars were delivered in November.",
+      "group": "Science & Today",
+      "id": "q15",
+      "options": [
+        "24.8%",
+        "19.8%",
+        "14.8%",
+        "34.8%"
+      ],
+      "question": "Battery electric vehicles made up what record share of Australian new car sales in November 2026?",
+      "type": "multiple_choice"
+    }
+  ]
+}
