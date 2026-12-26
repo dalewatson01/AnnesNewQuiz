@@ -1,218 +1,218 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-26",
   "difficulty": 8,
   "questions": [
     {
-      "answer": "The Great Escape",
+      "answer": "Bing Crosby",
       "category": "Film",
-      "fact": "The jump was performed by stuntman Bud Ekins.",
+      "fact": "Danny Kaye played Phil Davis.",
       "group": "Screen & Stage",
       "id": "q1",
       "options": [
-        "Bullitt",
-        "The Magnificent Seven",
-        "The Great Escape",
-        "Papillon"
+        "Bing Crosby",
+        "Danny Kaye",
+        "Fred Astaire",
+        "Gene Kelly"
       ],
-      "question": "Which 1963 film features Steve McQueen in a famous motorcycle jump?",
+      "question": "Which actor played Bob Wallace in 'White Christmas' (1954)?",
       "type": "multiple_choice"
     },
     {
-      "answer": "Kirk Douglas",
+      "answer": "Michael Curtiz",
       "category": "Film",
-      "fact": "Douglas also produced the film.",
+      "fact": "The film won the Academy Award for Best Picture.",
       "group": "Screen & Stage",
       "id": "q2",
-      "question": "Which actor played the title role in 'Spartacus' (1960)?",
+      "question": "Who directed 'Casablanca' (1942)?",
       "type": "typed"
     },
     {
-      "answer": "Neighbours",
+      "answer": "Tony Robinson",
       "category": "Television",
-      "fact": "Neighbours first aired in 1985.",
+      "fact": "Robinson later presented the archaeology series 'Time Team'.",
       "group": "Screen & Stage",
       "id": "q3",
       "options": [
-        "A Country Practice",
-        "The Sullivans",
-        "Home and Away",
-        "Neighbours"
+        "Rowan Atkinson",
+        "Tony Robinson",
+        "Stephen Fry",
+        "Hugh Laurie"
       ],
-      "question": "Which Australian soap opera is set in Ramsay Street?",
+      "question": "Which actor played Baldrick in 'Blackadder'?",
       "type": "multiple_choice"
     },
     {
-      "answer": "Dire Straits",
+      "answer": "Kirsty MacColl",
       "category": "Music",
-      "fact": "'Money for Nothing' was the album's biggest single.",
+      "fact": "Shane MacGowan sang the male part.",
       "group": "Music & Pop Culture",
       "id": "q4",
       "options": [
-        "The Police",
-        "Dire Straits",
-        "Fleetwood Mac",
-        "Genesis"
+        "Sinéad O'Connor",
+        "Kate Bush",
+        "Annie Lennox",
+        "Kirsty MacColl"
       ],
-      "question": "Which band released the 1985 album 'Brothers in Arms'?",
+      "question": "Who sang the female part in The Pogues' 'Fairytale of New York'?",
       "type": "multiple_choice"
     },
     {
-      "answer": "Dolly Parton",
+      "answer": "Ben E. King",
       "category": "Music",
-      "fact": "Parton wrote the song about a bank teller who flirted with her husband.",
+      "fact": "King co-wrote the song with Leiber and Stoller.",
       "group": "Music & Pop Culture",
       "id": "q5",
-      "question": "Which singer released the hit 'Jolene' in 1973?",
+      "question": "Which singer had a 1961 hit with 'Stand by Me'?",
       "type": "typed"
     },
     {
-      "answer": "Winnie-the-Pooh",
+      "answer": "Servants",
       "category": "Popular Culture",
-      "fact": "Pooh was named after a real bear at London Zoo.",
+      "fact": "Servants who had worked on Christmas Day were given the next day off.",
       "group": "Music & Pop Culture",
       "id": "q6",
       "options": [
-        "Paddington Bear",
-        "The Gruffalo",
-        "Winnie-the-Pooh",
-        "Peter Rabbit"
+        "Children",
+        "Neighbours",
+        "Servants",
+        "Shopkeepers"
       ],
-      "question": "Which bear, created by A.A. Milne, is very fond of honey?",
+      "question": "Boxing Day takes its name from the tradition of giving Christmas boxes to whom?",
       "type": "multiple_choice"
     },
     {
-      "answer": "Northern Territory",
+      "answer": "Molonglo River",
       "category": "Australia",
-      "fact": "Uluru is in Uluru-Kata Tjuta National Park.",
+      "fact": "Lake Burley Griffin was formed by damming the Molonglo.",
       "group": "Australia & the World",
       "id": "q7",
       "options": [
-        "Northern Territory",
-        "Queensland",
-        "South Australia",
-        "Western Australia"
+        "Murrumbidgee River",
+        "Snowy River",
+        "Lachlan River",
+        "Molonglo River"
       ],
-      "question": "In which Australian state or territory is Uluru located?",
+      "question": "Which river flows through Canberra?",
       "type": "multiple_choice"
     },
     {
-      "answer": "Ankara",
+      "answer": "Vilnius",
       "category": "Geography",
-      "fact": "Istanbul is Turkey's largest city, but Ankara is the capital.",
+      "fact": "Vilnius is known for its baroque old town.",
       "group": "Australia & the World",
       "id": "q8",
       "options": [
-        "Antalya",
-        "Istanbul",
-        "Ankara",
-        "Izmir"
+        "Vilnius",
+        "Riga",
+        "Tallinn",
+        "Warsaw"
       ],
-      "question": "What is the capital city of Turkey?",
+      "question": "What is the capital city of Lithuania?",
       "type": "multiple_choice"
     },
     {
-      "answer": "Winston Churchill",
+      "answer": "70",
       "category": "History",
-      "fact": "Churchill was prime minister from 1940 to 1945.",
+      "fact": "She reigned from 1952 until her death in 2022.",
       "group": "Australia & the World",
       "id": "q9",
       "options": [
-        "Anthony Eden",
-        "Winston Churchill",
-        "Neville Chamberlain",
-        "Clement Attlee"
+        "60",
+        "65",
+        "70",
+        "75"
       ],
-      "question": "Who was the British prime minister for most of the Second World War?",
+      "question": "For how many years did Queen Elizabeth II reign?",
       "type": "multiple_choice"
     },
     {
-      "answer": "Kenneth Grahame",
+      "answer": "Georges Bizet",
       "category": "Arts & Literature",
-      "fact": "The book was first published in 1908.",
+      "fact": "The opera is set in Seville, Spain.",
       "group": "Arts, Words & Food",
       "id": "q10",
       "options": [
-        "Kenneth Grahame",
-        "A.A. Milne",
-        "Enid Blyton",
-        "Beatrix Potter"
+        "Charles Gounod",
+        "Georges Bizet",
+        "Jules Massenet",
+        "Camille Saint-Saëns"
       ],
-      "question": "Who wrote 'The Wind in the Willows'?",
+      "question": "Who composed the opera 'Carmen'?",
       "type": "multiple_choice"
     },
     {
-      "answer": "5",
+      "answer": "Good journey",
       "category": "Words & Language",
-      "fact": "The vowels are A, E, I, O and U.",
+      "fact": "It is said to someone setting out on a trip.",
       "group": "Arts, Words & Food",
       "id": "q11",
       "options": [
-        "4",
-        "5",
-        "7",
-        "6"
+        "Good journey",
+        "Good luck",
+        "Good night",
+        "Good appetite"
       ],
-      "question": "How many vowels are there in the English alphabet?",
+      "question": "The French phrase 'bon voyage' means what?",
       "type": "multiple_choice"
     },
     {
-      "answer": "Rice",
+      "answer": "Arborio rice",
       "category": "Food & Drink",
-      "fact": "Sake is made by fermenting rice.",
+      "fact": "Arborio rice gives risotto its creamy texture.",
       "group": "Arts, Words & Food",
       "id": "q12",
       "options": [
-        "Corn",
-        "Wheat",
-        "Barley",
-        "Rice"
+        "Basmati rice",
+        "Jasmine rice",
+        "Arborio rice",
+        "Wild rice"
       ],
-      "question": "Which grain is used to make the Japanese drink sake?",
+      "question": "Risotto is traditionally made with which type of rice?",
       "type": "multiple_choice"
     },
     {
-      "answer": "Oak",
+      "answer": "Uranus",
       "category": "Science & Nature",
-      "fact": "A single oak can produce thousands of acorns in a good year.",
+      "fact": "Uranus appears to roll around the Sun on its side.",
       "group": "Science & Today",
       "id": "q13",
       "options": [
-        "Elm",
-        "Birch",
-        "Maple",
-        "Oak"
+        "Neptune",
+        "Saturn",
+        "Mars",
+        "Uranus"
       ],
-      "question": "Acorns are the nuts of which tree, whose wood is prized for barrels and furniture?",
+      "question": "Which planet rotates on its side, tilted at about 98 degrees?",
       "type": "multiple_choice"
     },
     {
-      "answer": "Ganymede",
-      "category": "Science & Nature",
-      "fact": "Ganymede orbits Jupiter and is larger than the planet Mercury.",
+      "answer": "6",
+      "category": "Sport",
+      "fact": "Six-ball overs became standard in the twentieth century.",
       "group": "Science & Today",
       "id": "q14",
       "options": [
-        "Ganymede",
-        "Callisto",
-        "Titan",
-        "Earth's Moon"
+        "4",
+        "6",
+        "8",
+        "10"
       ],
-      "question": "Which is the largest moon in our solar system?",
+      "question": "In cricket, how many balls are bowled in a standard over?",
       "type": "multiple_choice"
     },
     {
-      "answer": "24.8%",
+      "answer": "17",
       "category": "Current Events",
-      "fact": "More than 26,000 electric cars were delivered in November.",
+      "fact": "The selected projects total 5.4 gigawatts of generation.",
       "group": "Science & Today",
       "id": "q15",
       "options": [
-        "24.8%",
-        "19.8%",
-        "14.8%",
-        "34.8%"
+        "17",
+        "7",
+        "27",
+        "37"
       ],
-      "question": "Battery electric vehicles made up what record share of Australian new car sales in November 2026?",
+      "question": "How many renewable energy projects were selected in the federal Capacity Investment Scheme Tender 9, announced this month?",
       "type": "multiple_choice"
     }
   ]
